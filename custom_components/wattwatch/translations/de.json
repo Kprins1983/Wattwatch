@@ -1,0 +1,60 @@
+{
+    "title": "WattWatch",
+    "config": {
+        "step": {
+            "user": {
+                "title": "WattWatch starten",
+                "description": "Bestätige die Einrichtung, um zu beginnen. WattWatch erkennt Leistungssensoren und lernt mindestens 7 Tage lang. Du musst weder Geräte auswählen noch Helfer einrichten. Hinweise erscheinen in Home Assistant. Die automatisch erstellte Übersicht findest du auf der Geräteseite von WattWatch. Ausnahmen kannst du später unter „Konfigurieren“ ändern."
+            }
+        },
+        "abort": {
+            "already_configured": "WattWatch ist bereits eingerichtet."
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "Optionale Einstellungen",
+                "description": "Es sind keine Änderungen erforderlich. Ausschlüsse haben Vorrang. Nur Sensoren mit den Einheiten W, kW und mW werden überwacht. Negative Messwerte werden nicht erfasst.",
+                "data": {
+                    "notifications": "Bei Auffälligkeiten benachrichtigen",
+                    "excluded": "Diese Sensoren ausschließen",
+                    "included": "Diese Sensoren immer einbeziehen",
+                    "phones": "Push-Benachrichtigungen an diese Smartphones senden",
+                    "sensitivity": "Empfindlichkeit"
+                }
+            }
+        }
+    },
+    "entity": {
+        "sensor": {
+            "overview": {
+                "name": "Überwachte Geräte"
+            },
+            "appliance": {
+                "state": {
+                    "learning": "Lernphase",
+                    "normal": "Normal",
+                    "anomaly": "Auffälligkeit",
+                    "unavailable": "Keine Messwerte",
+                    "excluded": "Ausgeschlossen",
+                    "insufficient_data": "Zu wenige Messwerte"
+                }
+            }
+        },
+        "binary_sensor": {
+            "anomaly": {
+                "name": "Ungewöhnlicher Verbrauch"
+            }
+        }
+    },
+    "selector": {
+        "sensitivity": {
+            "options": {
+                "normal": "Normal",
+                "wide": "Großer Toleranzbereich",
+                "sensitive": "Empfindlich"
+            }
+        }
+    }
+}
